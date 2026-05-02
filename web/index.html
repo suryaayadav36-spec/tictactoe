@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe AI - Ultimate Game Experience</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="background-gradient"></div>
+  
+  <main class="container">
+    <header class="header">
+      <div class="logo">
+        <i class="fas fa-brain"></i>
+        <h1>Tic Tac Toe AI</h1>
+      </div>
+      <p class="tagline">Challenge the Machine Intelligence</p>
+    </header>
+
+    <section class="game-section">
+      <div class="controls-panel">
+        <div class="control-group">
+          <label for="playerSelect">Your Symbol:</label>
+          <div class="symbol-selector">
+            <input type="radio" id="playerX" name="player" value="X" checked>
+            <label for="playerX" class="symbol-btn x-symbol">X</label>
+            <input type="radio" id="playerO" name="player" value="O">
+            <label for="playerO" class="symbol-btn o-symbol">O</label>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <label for="difficultySelect">AI Difficulty:</label>
+          <select id="difficultySelect" class="difficulty-selector">
+            <option value="easy">Easy</option>
+            <option value="medium" selected>Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+
+        <div class="button-group">
+          <button id="startBtn" class="btn btn-primary">
+            <i class="fas fa-play"></i> Start Game
+          </button>
+          <button id="restartBtn" class="btn btn-secondary" disabled>
+            <i class="fas fa-redo"></i> Restart
+          </button>
+        </div>
+      </div>
+
+      <div class="game-info">
+        <div class="status-card">
+          <div id="status" class="status-text">Ready to play? Click Start!</div>
+        </div>
+
+        <div id="board" class="board" aria-label="Tic Tac Toe board">
+          <!-- 9 cells inserted by JS -->
+        </div>
+
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-label">Wins:</span>
+            <span id="wins" class="stat-value">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Losses:</span>
+            <span id="losses" class="stat-value">0</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Draws:</span>
+            <span id="draws" class="stat-value">0</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p><i class="fas fa-lightbulb"></i> Powered by Minimax AI Algorithm</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
